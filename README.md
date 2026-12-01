@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Clothing E-Commerce Platform
 
-## Getting Started
+A full-stack clothing store with a customer shopping experience and a separate admin dashboard. I built it to practise the systems behind an online store, from authentication and product data to orders and management tools.
 
-First, run the development server:
+## Features
+- Browse products by categories and collections
+- Customer accounts and shopping/order flows
+- Admin pages for products, categories, collections, departments, orders, returns, users, and settings
+- Product image handling with Cloudinary
+- Dashboard analytics and visualisations
+- Validation and server-side business logic
+
+## Tech stack
+Next.js, React, TypeScript, Tailwind CSS, Prisma, PostgreSQL, Better Auth and authentication-related integrations, Cloudinary, Framer Motion, and Recharts.
+
+## Run locally
+```bash
+git clone https://github.com/emmanuelpam03/clothes_store_E-Commerce.git
+cd clothes_store_E-Commerce
+pnpm install
+```
+Configure your own PostgreSQL, authentication, Cloudinary, and relevant email credentials locally. Never commit secrets.
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
+pnpm exec prisma generate
+pnpm exec prisma migrate deploy
 pnpm dev
-# or
-bun dev
+```
+Open **http://localhost:3000**. Full functionality requires correctly configured integrations.
+
+## Checks
+```bash
+pnpm lint
+pnpm test
+pnpm build
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## What I learned
+The admin dashboard helped me understand how the customer-facing experience connects to product management, orders, access control, and other operations.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+[Source code](https://github.com/emmanuelpam03/clothes_store_E-Commerce) · [Portfolio](https://emmanuelpam.work)
